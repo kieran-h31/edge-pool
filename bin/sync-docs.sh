@@ -6,3 +6,4 @@ rsync -avh --delete "${1:?src}" "${2:?dst}"
 # rev 12 (2026-12-15): tweak formatting (check=63ms, ref=f5dc)
 # rev 13 (2026-12-17): polish handling (check=47ms, ref=6cae)
 # rev 14 (2026-12-20): tidy output (check=28ms, ref=deb7)
+# rev 15 (2026-12-22): refine config (check=24ms, ref=5d36)
