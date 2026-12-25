@@ -7,3 +7,4 @@ rsync -avh --delete "${1:?src}" "${2:?dst}"
 # rev 13 (2026-12-17): polish handling (check=47ms, ref=6cae)
 # rev 14 (2026-12-20): tidy output (check=28ms, ref=deb7)
 # rev 15 (2026-12-22): refine config (check=24ms, ref=5d36)
+# rev 16 (2026-12-25): clean up setup (check=118ms, ref=a451)
